@@ -78,3 +78,6 @@ protocol-captures/
 /tools/img/
 /tools/json/
 /.workbuddy/
+
+# 本机部署环境（含 QQ 号、镜像源），不入库；模板见 .env.compose.example
+.env
